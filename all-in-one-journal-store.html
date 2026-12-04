@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover reading, motivational, self-growth and learning books at All in One Journal Store. Browse our collection and contact us to place an order.">
+  <meta name="theme-color" content="#173b32">
+  <title>All in One Journal Store | Books for Every Curious Mind</title>
+  <style>
+    :root{--green:#173b32;--green2:#245747;--cream:#f7f4ec;--gold:#d6ad65;--ink:#202720;--muted:#66716a;--white:#fff;--line:#e7e5dc}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+    header{background:var(--green);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #0002}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:20px;letter-spacing:.2px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:24px;align-items:center;font-size:14px}nav a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 20px;font-weight:700;border:0;cursor:pointer}
+    .nav-cta{background:var(--gold);color:#18251f}.hero{background:linear-gradient(115deg,#14392f 0%,#245747 65%,#315f4d 100%);color:#fff;padding:88px 0 82px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(38px,5vw,64px);line-height:1.08;margin:15px 0 20px;letter-spacing:-1.5px}.hero p{max-width:600px;color:#e4ece6;font-size:17px}
+    .btn-primary{background:var(--gold);color:#1b2b23}.btn-outline{border:1px solid #ffffff80;color:#fff;margin-left:10px}.hero-note{font-size:12px!important;color:#cbd8d0!important;margin-top:18px}
+    .book-stack{min-height:330px;display:grid;place-items:center;position:relative}.book{width:190px;height:260px;border-radius:5px 14px 14px 5px;box-shadow:18px 22px 30px #071c16a8;position:absolute;display:flex;flex-direction:column;justify-content:space-between;padding:24px;color:#fff;border-left:9px solid #ffffff28}
+    .book small{letter-spacing:2px;font-size:10px}.book strong{font-family:Georgia,serif;font-size:28px;line-height:1.15}.book em{font-size:11px;font-style:normal}
+    .book.one{background:#bd8750;transform:rotate(-13deg) translate(-58px,8px)}.book.two{background:#526f65;transform:rotate(9deg) translate(54px,4px)}.book.three{background:#d8c69f;color:#263b31;transform:rotate(1deg) translate(0,-12px);z-index:2}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(28px,3.5vw,40px);line-height:1.2;margin:8px 0 12px;color:var(--green)}.section-head p{color:var(--muted);margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.category{background:var(--cream);padding:24px;border-radius:16px}.category .symbol{font-size:28px}.category h3{margin:10px 0 4px;color:var(--green)}.category p{font-size:14px;color:var(--muted);margin:0}
+    .products{background:#faf9f5}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #1c30200a}
+    .cover{height:205px;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#e8ddc8,#f7f2e8)}.cover span{width:120px;height:160px;background:#315c4b;color:#fff;box-shadow:8px 9px 14px #0003;display:flex;flex-direction:column;justify-content:space-between;padding:16px 12px;font-family:Georgia,serif;text-align:center;font-size:18px;line-height:1.2;border-left:6px solid #ffffff35}
+    .cover.c2{background:linear-gradient(135deg,#d9e3dc,#f3f5ee)}.cover.c2 span{background:#b67b4a}.cover.c3{background:linear-gradient(135deg,#e7dce1,#f7eff1)}.cover.c3 span{background:#485b77}
+    .product-info{padding:20px}.product-info h3{margin:0 0 7px;color:var(--green)}.product-info p{font-size:14px;color:var(--muted);margin:0 0 16px}.product-info .btn{background:var(--green);color:#fff;padding:10px 16px;font-size:13px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-panel{background:var(--cream);padding:32px;border-radius:18px}.about-panel h2{color:var(--green);font-size:34px;line-height:1.2;margin:8px 0 14px}.about-copy p{color:var(--muted)}
+    .promise{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}.promise div{padding:16px;border:1px solid var(--line);border-radius:12px}.promise strong{display:block;color:var(--green);font-size:14px}.promise span{font-size:12px;color:var(--muted)}
+    .contact{background:var(--cream)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.contact-card{background:#fff;border:1px solid var(--line);padding:28px;border-radius:16px}.contact-card h3{color:var(--green);margin-top:0}.contact-item{margin:16px 0}.contact-item small{display:block;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:10px}.contact-item a,.contact-item span{overflow-wrap:anywhere}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.contact-actions .btn{background:var(--green);color:#fff}.contact-actions .secondary{background:var(--gold);color:#1b2b23}
+    footer{background:#112d25;color:#e8eee9;padding:48px 0 20px}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:35px}.footer-grid h3,.footer-grid h4{color:var(--gold);margin:0 0 12px}.footer-grid p,.footer-grid a{color:#c6d2ca;font-size:13px}.footer-links{display:grid;gap:8px}.footer-links a:hover{color:var(--gold)}.copyright{border-top:1px solid #ffffff24;margin-top:35px;padding-top:18px;text-align:center;color:#aebdb4;font-size:12px}
+    .policy{padding:28px 0;border-top:1px solid #ffffff20}.policy details{margin:10px 0;background:#ffffff0a;border-radius:10px;padding:14px 16px}.policy summary{cursor:pointer;font-weight:700;color:var(--gold)}.policy p,.policy li{font-size:13px;color:#c6d2ca}.policy ul{padding-left:20px}
+    @media(max-width:800px){nav{gap:12px}nav a:not(.nav-cta){display:none}.hero{padding:65px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.book-stack{min-height:280px}.categories{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.nav{min-height:64px}.brand{font-size:17px}.nav-cta{padding:10px 14px;font-size:12px}.hero{padding:55px 0 40px}h1{font-size:42px}.hero p{font-size:15px}.book-stack{min-height:250px}.book{width:145px;height:205px;padding:16px}.book strong{font-size:21px}section{padding:58px 0}.categories,.product-grid,.promise,.footer-grid{grid-template-columns:1fr}.category{padding:19px}.cover{height:190px}.contact-card{padding:22px}.btn-outline{margin:10px 0 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">All in One <span>Journal Store</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#books">Books</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#books">Explore Books</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Read • Learn • Grow</div>
+        <h1>A good book can open a whole new world.</h1>
+        <p>Explore reading books, motivational titles and learning resources chosen for curious minds. Find your next read and contact us to enquire or place an order.</p>
+        <a class="btn btn-primary" href="#books">Explore Collection</a>
+        <a class="btn btn-outline" href="#contact">Contact Us</a>
+        <p class="hero-note">A welcoming place for readers, learners and lifelong explorers.</p>
+      </div>
+      <div class="book-stack" aria-label="Decorative illustration of a stack of books">
+        <div class="book one"><small>READ MORE</small><strong>Ideas that inspire</strong><em>ALL IN ONE JOURNAL STORE</em></div>
+        <div class="book two"><small>KEEP LEARNING</small><strong>Knowledge for life</strong><em>READ • LEARN • GROW</em></div>
+        <div class="book three"><small>YOUR NEXT CHAPTER</small><strong>Discover your next read</strong><em>BOOKS FOR EVERY MIND</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Browse by interest</div><h2>Something for every reader</h2><p>Explore different kinds of books and learning material. Our catalogue can be updated as new titles become available.</p></div>
+      <div class="categories">
+        <article class="category"><div class="symbol">📖</div><h3>Reading Books</h3><p>Enjoyable reads for your everyday reading time.</p></article>
+        <article class="category"><div class="symbol">🌱</div><h3>Motivational Books</h3><p>Ideas and inspiration for personal growth.</p></article>
+        <article class="category"><div class="symbol">🧠</div><h3>Learning Books</h3><p>Build knowledge and explore new subjects.</p></article>
+        <article class="category"><div class="symbol">📓</div><h3>Journals & Guides</h3><p>Resources to organise thoughts and goals.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="books">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our collection</div><h2>Find your next favourite read</h2><p>These are sample catalogue cards. Replace the sample titles and descriptions with the exact books, prices and availability before accepting orders.</p></div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="cover"><span>THE POWER<br>OF READING<small style="font:10px Arial;letter-spacing:1px">SAMPLE COVER</small></span></div>
+          <div class="product-info"><h3>Reading & Knowledge</h3><p>A sample listing for general reading and knowledge-building books. Ask us for current titles and availability.</p><a class="btn order-btn" href="#contact" data-product="Reading & Knowledge">Enquire / Order</a></div>
+        </article>
+        <article class="product">
+          <div class="cover c2"><span>GROW<br>EVERY DAY<small style="font:10px Arial;letter-spacing:1px">SAMPLE COVER</small></span></div>
+          <div class="product-info"><h3>Motivation & Personal Growth</h3><p>A sample listing for motivational and self-development books. Contact us for the latest catalogue.</p><a class="btn order-btn" href="#contact" data-product="Motivation & Personal Growth">Enquire / Order</a></div>
+        </article>
+        <article class="product">
+          <div class="cover c3"><span>LEARN<br>SOMETHING NEW<small style="font:10px Arial;letter-spacing:1px">SAMPLE COVER</small></span></div>
+          <div class="product-info"><h3>Learning & Study Resources</h3><p>A sample listing for learning resources and study-related books. Ask us about editions and availability.</p><a class="btn order-btn" href="#contact" data-product="Learning & Study Resources">Enquire / Order</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-panel"><div class="eyebrow">About our store</div><h2>Make reading part of your everyday life.</h2><p>All in One Journal Store is presented as a place to discover books, reading material, motivational titles and learning resources. We aim to make it simple for visitors to browse our collection and get in touch with us about an order.</p></div>
+      <div class="about-copy"><h2 style="color:var(--green)">A simple way to discover books</h2><p>Browse the catalogue, ask questions about a title and contact our store for order details. Before placing an order, customers can confirm the book edition, price, availability, delivery charges and estimated delivery time with us.</p><div class="promise"><div><strong>Curated categories</strong><span>Browse by reading interest</span></div><div><strong>Helpful enquiries</strong><span>Ask before ordering</span></div><div><strong>Clear information</strong><span>Confirm order details first</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Questions or ready to order?</h2><p>Contact us for the current catalogue, product availability, pricing and delivery information.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Store contact details</h3>
+          <div class="contact-item"><small>Phone</small><a href="tel:+917297082933">+91 72970 82933</a></div>
+          <div class="contact-item"><small>Email</small><a href="mailto:Dayyabzubairu8@gmail.com">Dayyabzubairu8@gmail.com</a></div>
+          <div class="contact-item"><small>Business address</small><span>Flat 402, Sea Breeze Apartments, 15th Road, Near Linking Road, Bandra West, Mumbai, Maharashtra – 400050, India</span></div>
+          <div class="contact-actions"><a class="btn" href="tel:+917297082933">Call Us</a><a class="btn secondary" href="mailto:Dayyabzubairu8@gmail.com?subject=Book%20Enquiry">Email Us</a></div>
+        </div>
+        <div class="contact-card">
+          <h3>Send a book enquiry</h3>
+          <p style="color:var(--muted);font-size:14px">Select a topic and use the button below to open your email app with an enquiry message ready to send.</p>
+          <form id="enquiryForm">
+            <label for="customerName">Your name</label><input id="customerName" required placeholder="Enter your name" style="display:block;width:100%;padding:13px;border:1px solid var(--line);border-radius:9px;margin:6px 0 15px;font:inherit">
+            <label for="customerEmail">Your email or phone</label><input id="customerEmail" required placeholder="How can we contact you?" style="display:block;width:100%;padding:13px;border:1px solid var(--line);border-radius:9px;margin:6px 0 15px;font:inherit">
+            <label for="interest">Book / enquiry details</label><textarea id="interest" required rows="4" placeholder="Tell us which book you are interested in..." style="display:block;width:100%;padding:13px;border:1px solid var(--line);border-radius:9px;margin:6px 0 15px;font:inherit;resize:vertical"></textarea>
+            <button class="btn" type="submit" style="background:var(--green);color:white">Prepare Enquiry Email</button>
+          </form>
+          <p style="font-size:11px;color:var(--muted);margin-bottom:0">This form opens your email application; it does not submit or store information on this website.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><h3>All In One General Store</h3><p>Books, reading material, motivational titles and learning resources. Contact us to confirm catalogue details, availability, pricing and delivery.</p></div>
+      <div><h4>Quick Links</h4><div class="footer-links"><a href="#home">Home</a><a href="#books">Browse Books</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></div></div>
+      <div><h4>Contact & Address</h4><p>+91 72970 82933<br><a href="mailto:Dayyabzubairu8@gmail.com">Dayyabzubairu8@gmail.com</a></p><p>Flat 402, Sea Breeze Apartments, 15th Road, Near Linking Road, Bandra West, Mumbai, Maharashtra – 400050, India</p></div>
+    </div>
+    <div class="policy">
+      <details id="privacy"><summary>Privacy Policy</summary><p><strong>Information you provide:</strong> If you contact us by phone or email, we may receive the name, contact details and enquiry information you choose to share.</p><p><strong>How we use it:</strong> We use enquiry information to respond to questions, confirm book availability, discuss orders and provide customer support. We do not sell personal information.</p><p><strong>Sharing and security:</strong> We do not intentionally disclose enquiry details except where needed to respond to you, provide a requested service, comply with law or protect our rights. No online transmission or storage method can be guaranteed completely secure.</p><p><strong>Cookies and third parties:</strong> This basic static page does not set analytics or advertising cookies by itself. Your browser, email provider or any third-party service you choose to use may process data under its own policies.</p><p><strong>Your choices:</strong> You may contact us to ask about the personal information you have shared or request correction or deletion, subject to applicable legal requirements.</p><p><strong>Contact:</strong> Dayyabzubairu8@gmail.com | +91 72970 82933. This policy should be reviewed and updated to reflect the actual tools and processes used by the business.</p></details>
+      <details id="terms"><summary>Terms & Conditions</summary><p>By using this website, you agree to use it lawfully and provide accurate information when making an enquiry.</p><ul><li>Product descriptions and sample catalogue cards are for general information. Confirm the exact title, author, edition, format, condition, price and availability with us before ordering.</li><li>An enquiry is not a confirmed order. An order is accepted only after the store confirms the details and any applicable payment and delivery arrangements.</li><li>Prices, stock and delivery estimates may change. Any applicable taxes or delivery charges will be communicated before order confirmation.</li><li>Book covers and descriptions may be illustrative. The actual supplied product may differ by edition or publisher.</li><li>Website content may be updated from time to time. We may decline or cancel an order where an item is unavailable or information is incorrect, and will communicate with the customer.</li><li>These terms are subject to applicable laws in India. Nothing here limits rights that cannot legally be excluded.</li></ul><p>For questions, contact Dayyabzubairu8@gmail.com or +91 72970 82933.</p></details>
+      <details id="shipping"><summary>Shipping & Delivery Policy</summary><p>Delivery availability, charges, courier method and estimated timelines depend on the customer's location and the item ordered. Please confirm these details with us before making payment. We will share available dispatch and tracking details, where applicable, after an order is confirmed. Delivery estimates are indicative and may be affected by courier or other circumstances outside our control.</p></details>
+      <details id="refund"><summary>Cancellation, Returns & Refund Policy</summary><p>Please check the title, edition, format, condition, price and delivery details before confirming an order. To request cancellation, return or help with a damaged, incorrect or missing item, contact us at the phone number or email above as soon as possible and share your order details. We will review the request and explain the available resolution in line with applicable consumer laws and the specific order circumstances. Any eligible refund will be processed using the agreed payment method; timing depends on the payment provider. This policy does not remove any statutory consumer rights.</p></details>
+      <details id="contact-policy"><summary>Contact Information</summary><p>All In One General Store<br>Flat 402, Sea Breeze Apartments, 15th Road, Near Linking Road, Bandra West, Mumbai, Maharashtra – 400050, India<br>Phone: +91 72970 82933<br>Email: Dayyabzubairu8@gmail.com</p></details>
+    </div>
+    <div class="copyright">© <span id="year"></span> All In One General Store. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('.order-btn').forEach(function(button){
+    button.addEventListener('click', function(){
+      var product = button.getAttribute('data-product');
+      document.getElementById('interest').value = 'I would like to enquire about: ' + product + '. Please share the price and availability.';
+    });
+  });
+  document.getElementById('enquiryForm').addEventListener('submit', function(event){
+    event.preventDefault();
+    var name = document.getElementById('customerName').value.trim();
+    var contact = document.getElementById('customerEmail').value.trim();
+    var message = document.getElementById('interest').value.trim();
+    var subject = encodeURIComponent('Book enquiry from website');
+    var body = encodeURIComponent('Name: ' + name + '\nContact: ' + contact + '\nEnquiry: ' + message);
+    window.location.href = 'mailto:Dayyabzubairu8@gmail.com?subject=' + subject + '&body=' + body;
+  });
+</script>
+</body>
+</html>
